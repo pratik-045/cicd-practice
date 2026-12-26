@@ -1,0 +1,21 @@
+
+name: My First CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Welcome Message
+        run: echo "Hello Pratik! My first CI/CD workflow is running."
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: Check Files
+        run: ls
